@@ -1,0 +1,5 @@
+method,coverage_percent,mean_width
+percentile,94.0,31.354
+basic,94.7,31.562
+bca,94.7,31.620
+studentized,95.7,32.276
